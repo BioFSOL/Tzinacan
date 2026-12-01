@@ -1,0 +1,82 @@
+TZINACAN {version}
+=================
+
+Depurador de grabaciones ultrasónicas de murciélagos («tzinacan» significa
+«murciélago» en náhuatl).
+
+Clasifica grabaciones ultrasónicas de murciélagos (WAV o FLAC, de cualquier
+detector) en murciélago, revisar y ruido. Los archivos originales nunca se
+modifican.
+
+
+QUÉ NECESITA LA COMPUTADORA
+---------------------------
+- Windows 10 (versión 1809 o posterior) u 11, de 64 bits.
+  En Windows 11 para procesadores ARM funciona mediante la emulación de Windows.
+  No funciona en Windows 7 u 8, en Windows de 32 bits, macOS ni Linux.
+- Unos 300 MB libres para el programa, más el espacio de la carpeta de salida
+  (si se copian los WAV, ocupa tanto como las grabaciones).
+- Recomendado: 8 GB de RAM y un procesador de 4 núcleos o más. Con menos
+  funciona, pero más lento (unos 2 s por grabación de 15 s y por núcleo).
+
+NO hace falta instalar Python ni ningún otro programa, ni tener
+permisos de administrador ni conexión a internet.
+
+
+CÓMO INSTALARLO
+---------------
+1. Descomprime el ZIP completo (clic derecho > Extraer todo...) en una carpeta
+   tuya, por ejemplo Documentos. NO lo abras directamente desde dentro del ZIP:
+   así no funciona.
+2. Entra en la carpeta "Tzinacan" y abre
+   "Tzinacan.exe". Para tenerlo a mano: clic derecho sobre el
+   .exe > Mostrar más opciones > Enviar a > Escritorio (crear acceso directo).
+3. La primera vez puede tardar unos segundos en abrir.
+
+No muevas el .exe fuera de su carpeta: necesita la carpeta "_internal" que
+está junto a él. Para desinstalarlo, borra la carpeta.
+
+
+SI WINDOWS LO BLOQUEA
+---------------------
+El programa no está firmado digitalmente, así que Windows puede desconfiar:
+
+- "Windows protegió su PC" (SmartScreen): haz clic en "Más información" y luego
+  en "Ejecutar de todas formas".
+- Si el ZIP se descargó de internet o de un correo y el programa no abre: antes
+  de descomprimir, clic derecho sobre el ZIP > Propiedades > marca
+  "Desbloquear" > Aceptar, y vuelve a descomprimir.
+- Si el antivirus lo pone en cuarentena (falso positivo frecuente en programas
+  hechos con Python), restáuralo y agrega la carpeta como excepción, o pide
+  ayuda al responsable de sistemas.
+- "Control inteligente de aplicaciones" (Smart App Control, solo en algunas
+  instalaciones nuevas de Windows 11) bloquea los programas sin firma y no deja
+  hacer una excepción. Se puede desactivar en Seguridad de Windows > Control de
+  aplicaciones y navegador, pero después ya no se puede volver a activar sin
+  reinstalar Windows: si la computadora no es tuya, usa otra.
+
+
+USO RÁPIDO
+----------
+1. "Grabaciones": la carpeta con los .wav o .flac (se buscan también en
+   subcarpetas).
+2. "Salida": dónde guardar los resultados (se propone una sola).
+3. Si tu detector graba en expansión temporal (p. ej. Pettersson D240x),
+   pon el factor en "Expansión temporal" (10). Si no, déjalo en Automático.
+4. Botón "Depurar". Al terminar, revisa los archivos "revisar" en el visor
+   (teclas 1 = murciélago, 2 = ruido, 3 = revisar); tu decisión aparece en
+   la columna "Revisión".
+
+El manual completo está en README.md (se puede abrir con el Bloc de notas).
+
+
+MARCAS Y SOFTWARE DE TERCEROS
+-----------------------------
+Raven Pro es software del K. Lisa Yang Center for Conservation Bioacoustics del
+Cornell Lab of Ornithology (Cornell University). Tzinacan no está afiliado ni
+respaldado por ellos; solo lee el formato de texto de sus tablas de selección.
+Los demás nombres de detectores y programas son marcas de sus respectivos
+dueños y se mencionan solo para indicar compatibilidad.
+
+Tzinacan es software libre bajo la licencia MIT (ver LICENSE.txt). Las
+licencias de las bibliotecas incluidas están en la sección 8 de README.md.
