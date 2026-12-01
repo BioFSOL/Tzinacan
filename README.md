@@ -561,7 +561,7 @@ Qt y libsndfile se distribuyen como bibliotecas dinámicas separadas (carpeta
 
 ## 9. Autoría y licencia
 
-Desarrollado por Fernando Solís · Facultad de Estudios Superiores Zaragoza, UNAM.
+Desarrollado por Fernando Solís Cámara y Domínguez · Facultad de Estudios Superiores Zaragoza, UNAM.
 
 Tzinacan es software libre bajo la [licencia MIT](LICENSE): puedes usarlo, copiarlo,
 modificarlo y distribuirlo, también con fines comerciales, siempre que conserves el aviso
