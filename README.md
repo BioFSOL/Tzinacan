@@ -37,7 +37,7 @@ permisos de administrador, ni internet: el ejecutable trae su propio Python, Qt 
 bibliotecas de Visual C++. No funciona en Windows 7/8, Windows de 32 bits, macOS ni Linux.
 
 1. **Descarga** **`Tzinacan_<versión>_Windows.zip`** (≈130 MB) de la página de
-   [Releases](https://github.com/TU_USUARIO/tzinacan/releases) del repositorio, en la
+   [Releases](https://github.com/BioFSOL/Tzinacan/releases) del repositorio, en la
    sección *Assets* de la versión más reciente. Si compilaste el programa tú mismo, el ZIP
    está en `dist\`; cópialo a la otra computadora por USB, Google Drive, OneDrive…
 2. Descomprímelo completo (*clic derecho → Extraer todo…*) en una carpeta del usuario,
