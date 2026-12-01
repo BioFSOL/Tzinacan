@@ -11,6 +11,6 @@ Entrada/
 Salida/
 Tablas Raven/
 
-# Documentos de Word (se comparten aparte)
+# Documentos de Word
 docs/*.docx
 ~$*.docx
